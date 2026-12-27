@@ -1,0 +1,762 @@
+* {
+    padding: 0;
+    margin: 0;
+    transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease,
+        color 0.3s ease;
+}
+
+:root {
+    --game-bg: #F5D65B;
+}
+
+body,
+html {
+    background: #FFFCF2;
+}
+
+.head {
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Outfit', sans-serif;
+    color: #282719;
+    font-weight: 800;
+    font-size: 30;
+}
+
+.head .hd>i {
+    margin-top: 20px;
+    background: #F5D65B;
+    margin-right: 5px;
+    font-size: 30px;
+    padding: 6px;
+    border: #F5D65B;
+    border-radius: 15px;
+}
+
+.head .hd {
+    margin-top: 20px;
+    font-size: large;
+    margin-left: 8px;
+}
+
+
+hr {
+    margin-top: 25px;
+    margin-left: 40px;
+    margin-right: 50px;
+    border: none;
+    height: 1px;
+    background: #f7eec8;
+}
+
+.head #dark {
+    margin-right: 40px;
+    color: #7b7b03;
+    font-size: 20px;
+    margin-top: 28px;
+}
+
+.head #dark:hover {
+    color: #888804;
+    cursor: pointer;
+}
+
+.herohead {
+    margin-top: 1px;
+    width: 90%;
+    justify-self: center;
+    justify-content: center;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.herohead h3 {
+    font-size: 30px;
+}
+
+.herohead h3,
+.herohead p {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+    white-space: nowrap;
+    padding-top: 8px;
+}
+
+#yellow {
+    color: #f1b10f;
+}
+
+#black {
+    color: black;
+}
+
+.scoreboard {
+    display: flex;
+    width: 85%;
+    padding: 0 20px;
+    gap: 20px;
+    margin: 30px auto;
+    justify-content: center;
+    align-items: center;
+}
+
+.scoreboard .scores {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #FFF8DC;
+    border: 1px solid #f7eec8;
+    border-radius: 15px;
+    padding: 15px 25px;
+    flex: 1;
+    max-width: 230px;
+    transition: 0.2s ease;
+}
+
+.scoreboard .scores:hover {
+    box-shadow: 0px 5px 15px rgba(40, 39, 25, 0.07);
+    transform: translateY(-1px);
+}
+
+.scoreboard .scores>i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    color: #8B7600;
+    background: #F5E6A5;
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    border-radius: 12px;
+}
+
+.scoreboard .scores h3 {
+    font-size: 16px;
+    color: #757367;
+    font-weight: 500;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.scoreboard .scores p {
+    font-size: 20px;
+    color: #282719;
+    margin-top: 5px;
+    font-weight: 700;
+    font-family: sans-serif;
+}
+
+.react-area {
+    background: var(--game-bg);
+    height: 300px;
+    width: 40%;
+    margin-left: 446px;
+    margin-top: 30px;
+    border: none;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-direction: column;
+    box-shadow: 0px 5px 15px rgba(40, 39, 25, 0.07);
+    transition: background-color 0.1s ease;
+}
+
+.back-games {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+    padding: 9px 14px;
+    background: #ede9d8;
+    color: #252525;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    margin-left: 40px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.back-games i {
+    color: #fdcb02;
+    font-size: 18px;
+}
+
+.back-games:hover {
+    background: #ebe5ca;
+    transform: translateX(-3px);
+}
+
+body.dark .back-games {
+    background: #252525;
+    color: #FFFCF2;
+}
+
+body.dark .back-games:hover {
+    background: #3333;
+    transform: translateX(-3px);
+}
+
+#restart {
+    width: 15%;
+    margin-top: 60px;
+    margin-left: 635px;
+    height: 50px;
+    border: none;
+    border-radius: 12px;
+    background: black;
+    font-family: sans-serif;
+    font-weight: 500;
+    font-size: medium;
+    cursor: pointer;
+    transition: 0.9s ease;
+    color: white;
+    margin-bottom: 22px;
+}
+
+#p {
+    font-family: sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    margin-left: -30px;
+    margin-top: 20px;
+    color: #444443;
+    text-align: center;
+    margin-bottom: -35px;
+}
+
+.react-area h3 {
+    font-size: 25px;
+    color: inherit;
+    margin-top: 5px;
+    font-weight: 600;
+    font-family: sans-serif;
+    margin-bottom: 10px;
+}
+
+.react-area p {
+    font-size: 16px;
+    color: inherit;
+    font-weight: 500;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.react-area>i {
+    font-size: 25px;
+    color: #F5D65B;
+    background: #39351E;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -35px;
+    margin-bottom: 20px;
+}
+
+
+body.dark,
+body.dark html {
+    background: #11120D;
+}
+
+body.dark .head {
+    color: #F5F0D8;
+}
+
+body.dark .head .hd>i {
+    background: #39351E;
+    border-color: #39351E;
+    color: #F5D65B;
+}
+
+body.dark .head #dark {
+    color: #F5D65B;
+}
+
+body.dark .head #dark:hover {
+    color: #E8C448;
+}
+
+body.dark hr {
+    background: #343225;
+}
+
+body.dark .herohead h3 #yellow {
+    color: #F5D65B;
+}
+
+body.dark .herohead h3 #black {
+    color: #F5F0D8;
+}
+
+body.dark .herohead p {
+    color: #B8B5A5;
+}
+
+body.dark .scoreboard .scores {
+    background: #202118;
+    border-color: #343225;
+}
+
+body.dark .scoreboard .scores>i {
+    background: #39351E;
+    color: #F5D65B;
+}
+
+body.dark .scoreboard .scores h3 {
+    color: #AAA896;
+}
+
+body.dark .scoreboard .scores p {
+    color: #F5F0D8;
+}
+
+body.dark .scoreboard .scores:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+}
+
+body.dark .react-area {
+    background: #39351E;
+    color: #F5D65B;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+body.dark .react-area.waiting {
+    background: #8F3028;
+    color: #FFFFFF;
+}
+
+body.dark .react-area.ready {
+    background: #176B3D;
+    color: #FFFFFF;
+}
+
+body.dark .react-area.early {
+    background: #39351E;
+    color: #F5D65B;
+}
+
+body.dark .react-area.result {
+    background: #202118;
+    color: #F5D65B;
+}
+
+body.dark .react-area.waiting {
+    background: #66532C;
+    color: #FFF8DC;
+}
+
+body.dark .react-area.waiting>i {
+    background: #39351E;
+    color: #F5D65B;
+}
+
+body.dark .react-area.ready {
+    background: #20563D;
+    color: #FFFFFF;
+}
+
+body.dark .react-area.ready>i {
+    background: #143D2B;
+    color: #FFFFFF;
+}
+
+body.dark .react-area h3,
+body.dark .react-area p {
+    color: inherit;
+}
+
+body.dark #p {
+    color: #AAA896;
+}
+
+body.dark #restart {
+    background: #F5D65B;
+    color: #282719;
+}
+
+body.dark #restart:hover {
+    background: #E8C448;
+}
+
+.react-area>i {
+    font-size: 25px;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -35px;
+    margin-bottom: 20px;
+    background: #fee05b;
+    color: #8B7600;
+}
+
+/* Waiting */
+.react-area.waiting>i {
+    background: #F5DFA5;
+    color: #8B6500;
+}
+
+/* Ready */
+.react-area.ready>i {
+    background: #BBD7BD;
+    color: #28543A;
+}
+
+/* Too early */
+.react-area.early>i {
+    background: #E8C94D;
+    color: #625000;
+}
+
+/* Result */
+.react-area.result>i {
+    background: #454234;
+    color: #F5D65B;
+}
+
+.react-area {
+    background: #F5D65B;
+    color: #282719;
+}
+
+/* Waiting */
+.react-area.waiting {
+    background: #FFF0C2;
+    color: #282719;
+}
+
+/* Ready */
+.react-area.ready {
+    background: #DCEBDD;
+    color: #214C32;
+}
+
+/* Too early */
+.react-area.early {
+    background: #F5D65B;
+    color: #282719;
+}
+
+/* Result */
+.react-area.result {
+    background: #282719;
+    color: #FFFFFF;
+}
+
+
+/* Tablet */
+@media (max-width: 1024px) {
+
+    .scoreboard {
+        width: 85%;
+        padding: 0;
+        gap: 15px;
+    }
+
+    .react-area {
+        width: 55%;
+        margin: 30px auto 0;
+    }
+
+    #restart {
+        width: 25%;
+        margin: 50px auto 22px;
+        display: block;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .head {
+        align-items: center;
+    }
+
+    .head .hd {
+        font-size: 17px;
+    }
+
+    .head .hd>i {
+        font-size: 23px;
+        margin-top: 0;
+    }
+
+    .head #dark {
+        margin: 0 20px 0 0;
+    }
+
+    hr {
+        margin: 18px 20px 0;
+    }
+
+    .back-games {
+        margin-left: 20px;
+        font-size: 14px;
+    }
+
+    .herohead {
+        width: 95%;
+        margin: 15px auto 0;
+    }
+
+    .herohead h3 {
+        font-size: 26px;
+    }
+
+    .herohead p {
+        font-size: 14px;
+        white-space: normal;
+    }
+
+    .scoreboard {
+        width: 90%;
+        gap: 12px;
+        margin: 25px auto;
+    }
+
+    .scoreboard .scores {
+        padding: 13px 15px;
+        gap: 10px;
+    }
+
+    .scoreboard .scores>i {
+        width: 38px;
+        height: 38px;
+        font-size: 21px;
+    }
+
+    .scoreboard .scores h3 {
+        font-size: 14px;
+    }
+
+    .scoreboard .scores p {
+        font-size: 19px;
+    }
+
+    .react-area {
+        width: 65%;
+        height: 280px;
+        margin: 25px auto 0;
+    }
+
+    #p {
+        margin-left: 0;
+        margin-top: 20px;
+        margin-bottom: 0;
+        padding: 0 15px;
+        line-height: 1.5;
+    }
+
+    #restart {
+        width: 35%;
+        height: 48px;
+        margin: 40px auto 22px;
+        display: block;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+
+    .head .hd {
+        font-size: 15px;
+    }
+
+    .head .hd>i {
+        font-size: 20px;
+        padding: 5px;
+    }
+
+    .head #dark {
+        font-size: 18px;
+        margin-right: 18px;
+    }
+
+    .back-games {
+        margin-left: 15px;
+        padding: 8px 11px;
+        font-size: 13px;
+    }
+
+    .herohead {
+        width: 94%;
+    }
+
+    .herohead h3 {
+        font-size: 23px;
+    }
+
+    .herohead p {
+        font-size: 12px;
+        padding: 8px 12px 0;
+    }
+
+    .scoreboard {
+        width: 92%;
+        gap: 8px;
+        margin: 22px auto;
+    }
+
+    .scoreboard .scores {
+        padding: 12px 9px;
+        gap: 7px;
+        border-radius: 12px;
+    }
+
+    .scoreboard .scores>i {
+        width: 32px;
+        height: 32px;
+        font-size: 18px;
+        border-radius: 9px;
+    }
+
+    .scoreboard .scores h3 {
+        font-size: 12px;
+    }
+
+    .scoreboard .scores p {
+        font-size: 17px;
+    }
+
+    .react-area {
+        width: 88%;
+        height: 260px;
+        margin-top: 25px;
+        border-radius: 16px;
+    }
+
+    .react-area h3 {
+        font-size: 22px;
+    }
+
+    .react-area p {
+        font-size: 14px;
+        padding: 0 12px;
+        text-align: center;
+    }
+
+    .react-area>i {
+        font-size: 23px;
+    }
+
+    #p {
+        font-size: 12px;
+        padding: 0 20px;
+    }
+
+    #restart {
+        width: 55%;
+        font-size: 14px;
+        margin-top: 35px;
+    }
+}
+
+/* Extra Small Mobile */
+@media (max-width: 350px) {
+
+    .scoreboard {
+        width: 95%;
+        gap: 6px;
+    }
+
+    .scoreboard .scores {
+        padding: 10px 6px;
+        gap: 5px;
+    }
+
+    .scoreboard .scores>i {
+        width: 28px;
+        height: 28px;
+        font-size: 16px;
+    }
+
+    .scoreboard .scores h3 {
+        font-size: 11px;
+    }
+
+    .scoreboard .scores p {
+        font-size: 16px;
+    }
+
+    .react-area {
+        width: 92%;
+        height: 240px;
+    }
+
+    .herohead h3 {
+        font-size: 21px;
+    }
+
+    #restart {
+        width: 65%;
+    }
+}
+
+
+
+/* Mobile and Tablet Header */
+@media (max-width: 768px) {
+
+    .head {
+        align-items: center;
+    }
+
+    .head .hd {
+        margin-top: 20px;
+        margin-left: 8px;
+        display: flex;
+        align-items: center;
+    }
+
+    .head .hd>i {
+        margin-top: 0;
+    }
+
+    .head #dark {
+        margin-top: 20px;
+        margin-right: 20px;
+        align-self: center;
+    }
+}
+
+/* Small Mobile Header */
+@media (max-width: 480px) {
+
+    .head .hd {
+        margin-top: 20px;
+        margin-left: 8px;
+    }
+
+    .head .hd>i {
+        margin-top: 0;
+    }
+
+    .head #dark {
+        margin-top: 15px;
+        margin-right: 18px;
+    }
+}
+
+html:has(body.dark),
+body.dark {
+    background: #11120D;
+    min-height: 100%;
+}
+
+body.dark {
+    min-height: 100vh;
+}
+html,
+body {
+    min-height: 100%;
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Vortal Games</string>
+    <string name="title_activity_main">Vortal Games</string>
+    <string name="package_name">com.pranjul.vortalgames</string>
+    <string name="custom_url_scheme">com.pranjul.vortalgames</string>
+</resources>

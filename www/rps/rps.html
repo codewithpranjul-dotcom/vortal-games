@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors | Vortal Games</title>
+    <link rel="stylesheet" href="rps.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="shortcut icon" href="../assests/favicon.png" type="image/x-icon">
+    <script src="rps.js" defer></script>
+</head>
+
+<body>
+    <div class="head">
+        <div class="hd">
+            <i class="bi bi-controller"></i>
+            VORTAL GAMES
+        </div>
+        <i class="bi bi-sun" id="dark"></i>
+    </div>
+    <hr>
+    <a href="../index.html" class="back-games">
+        <i class="bi bi-arrow-left"></i>
+        Back to Games
+    </a>
+    <div class="herohead">
+        <h3><span id="black">Rock</span> <span id="yellow">Paper</span> <span id="black">Scissors</span></h3>
+        <p>Make your move and beat the computer.</p>
+    </div>
+    <div class="game-card">
+        <div class="scoreboard">
+            <div class="score-box">
+                <p>YOU</p>
+                <strong id="player-score">0</strong>
+            </div>
+
+            <div class="vs">VS</div>
+
+            <div class="score-box">
+                <p>COMPUTER</p>
+                <strong id="computer-score">0</strong>
+            </div>
+        </div>
+
+        <div class="round-area">
+            <span>ROUND</span>
+            <strong id="round">1</strong>
+        </div>
+
+        <div class="battle-area">
+            <div class="player-battle">
+                <p>YOU</p>
+                <div class="battle-icon" id="player-choice">❔</div>
+            </div>
+            <div class="vs-text">VS</div>
+            <div class="player-battle">
+                <p>COMPUTER</p>
+                <div class="battle-icon" id="computer-choice">❔</div>
+            </div>
+        </div>
+
+        <div class="result-area">
+            <h3 id="result">Choose your move!</h3>
+            <p id="result-message">
+                Rock beats scissors, Paper beats rock, Scissors beats paper.
+            </p>
+        </div>
+
+        <div class="choice-area">
+            <h3>Make Your Move</h3>
+
+            <div class="choices">
+                <button class="choice" data-choice="Rock">
+                    <span>✊</span>
+                    <p>Rock</p>
+                </button>
+                <button class="choice" data-choice="Paper">
+                    <span>🖐️</span>
+                    <p>Paper</p>
+                </button>
+                <button class="choice" data-choice="Scissors">
+                    <span>✌️</span>
+                    <p>Scissors</p>
+                </button>
+            </div>
+        </div>
+        <div class="history">
+            <div class="history-heading">
+                <h3>Recent Rounds</h3>
+                <span><span id="rounds-played">0</span> rounds played.</span>
+            </div>
+
+            <div class="history-item" id="history">
+                <p class="empty">Your match history will appear here.</p>
+            </div>
+        </div>
+
+        <button id="restart">
+            <i class="bi bi-arrow-clockwise"></i>
+
+            Restart Game
+        </button>
+    </div>
+</body>
+
+</html>

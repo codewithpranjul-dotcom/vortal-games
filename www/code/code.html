@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Breaker | Vortal Games</title>
+    <link rel="stylesheet" href="code.css">
+    <link rel="shortcut icon" href="../assests/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <script src="code.js" defer></script>
+</head>
+
+<body>
+    <div class="head">
+        <div class="hd">
+            <i class="bi bi-controller"></i>
+            VORTAL GAMES
+        </div>
+        <i class="bi bi-sun" id="dark"></i>
+    </div>
+    <hr>
+    <a href="../index.html" class="back-games">
+        <i class="bi bi-arrow-left"></i>
+        Back to Games
+    </a>
+    <div class="herohead">
+        <h3><span id="black">Code</span> <span id="yellow">Breaker</span></h3>
+        <p>Crack the 4-digit code.</p>
+    </div>
+
+    <div class="game-card">
+        <div class="attempts">
+            <h3>Attempts left</h3>
+            <strong><span id="attempts">8</span>/8</strong>
+        </div>
+
+        <div class="secret-area">
+            <p>SECRET CODE</p>
+            <div class="secret-boxes">
+                <div class="secret-box">?</div>
+                <div class="secret-box">?</div>
+                <div class="secret-box">?</div>
+                <div class="secret-box">?</div>
+            </div>
+        </div>
+
+        <div class="input-area">
+            <h3>Enter Your Guess</h3>
+            <div class="code-inputs">
+                <input type="text" class="digit" maxlength="1" inputmode="numeric">
+                <input type="text" class="digit" maxlength="1" inputmode="numeric">
+                <input type="text" class="digit" maxlength="1" inputmode="numeric">
+                <input type="text" class="digit" maxlength="1" inputmode="numeric">
+            </div>
+            <button id="submit">Submit</button>
+            <p id="message">Enter four different digits.</p>
+        </div>
+        <div class="history">
+            <h3>Your Attempts</h3>
+
+            <div class="history-item" id="history">
+                <p class="empty">Your guess will appear here.</p>
+            </div>
+
+        </div>
+
+        <div id="result" class="result hidden">
+            <h2 id="result-title"></h2>
+            <p id="result-message"></p>
+            <button id="restart">Play Again ↻</button>
+        </div>
+    </div>
+</body>
+
+</html>

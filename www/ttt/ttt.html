@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe | Vortal Games</title>
+    <link rel="stylesheet" href="ttt.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="shortcut icon" href="../assests/favicon.png" type="image/x-icon">
+    <script src="ttt.js" defer></script>
+</head>
+
+<body>
+    <div class="head">
+        <div class="hd">
+            <i class="bi bi-controller"></i>
+            VORTAL GAMES
+        </div>
+        <i class="bi bi-sun" id="dark"></i>
+    </div>
+    <hr>
+    <a href="../index.html" class="back-games">
+        <i class="bi bi-arrow-left"></i>
+        Back to Games
+    </a>
+    <div class="herohead">
+        <h3><span id="black">Tic</span> <span id="yellow">Tac</span> <span id="black">Toe</span></h3>
+        <p>Challenge a friend or play against the computer.</p>
+    </div>
+
+    <section id="mode-screen">
+        <h2>Choose a Mode</h2>
+
+        <div class="mode-options">
+            <button class="mode-card active" data-mode="two">
+                <i class="bi bi-people-fill"></i>
+                <span>Two Players</span>
+            </button>
+
+            <button class="mode-card" data-mode="computer">
+                <i class="bi bi-robot"></i>
+                <span>Computer</span>
+            </button>
+        </div>
+        <button id="start-game">Start Game &rarr;</button>
+    </section>
+
+    <section id="game-screen" class="hidden">
+        <div class="game-head">
+            <span id="mode-label"></span>
+            <button id="change-mode">Change Mode</button>
+        </div>
+
+        <div class="turn">
+            <span id="turn-symbol">X</span>
+            <span id="turn-text">Player X's Turn</span>
+        </div>
+
+        <div id="board">
+            <button class="cell" data-index="0"></button>
+            <button class="cell" data-index="1"></button>
+            <button class="cell" data-index="2"></button>
+            <button class="cell" data-index="3"></button>
+            <button class="cell" data-index="4"></button>
+            <button class="cell" data-index="5"></button>
+            <button class="cell" data-index="6"></button>
+            <button class="cell" data-index="7"></button>
+            <button class="cell" data-index="8"></button>
+        </div>
+
+        <button id="restart">Restart Game</button>
+    </section>
+
+    <section id="result-screen" class="hidden">
+        <h2 id="result-title">You Won</h2>
+        <p id="result-message">You Won</p>
+
+        <button id="play-again">Play Again</button>
+        <button id="result-mode">Change Mode</button>
+    </section>
+</body>
+
+</html>

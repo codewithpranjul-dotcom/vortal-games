@@ -1,0 +1,718 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body,
+html {
+    background: #FFFCF2;
+}
+
+.head {
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Outfit', sans-serif;
+    color: #282719;
+    font-weight: 800;
+    font-size: 30;
+}
+
+.head .hd>i {
+    margin-top: 20px;
+    background: #F5D65B;
+    margin-right: 5px;
+    font-size: 30px;
+    padding: 6px;
+    border: #F5D65B;
+    border-radius: 15px;
+}
+
+.head .hd {
+    margin-top: 20px;
+    font-size: large;
+    margin-left: 8px;
+}
+
+
+hr {
+    margin-top: 25px;
+    margin-left: 40px;
+    margin-right: 50px;
+    border: none;
+    height: 1px;
+    background: #f7eec8;
+}
+
+.head #dark {
+    margin-right: 40px;
+    color: #7b7b03;
+    font-size: 20px;
+    margin-top: 28px;
+}
+
+.head #dark:hover {
+    color: #888804;
+    cursor: pointer;
+}
+
+.back-games {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+    padding: 9px 14px;
+    background: #ede9d8;
+    color: #252525;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    margin-left: 40px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.back-games i {
+    color: #fdcb02;
+    font-size: 18px;
+}
+
+.back-games:hover {
+    background: #ebe5ca;
+    transform: translateX(-3px);
+}
+
+body.dark-theme .back-games {
+    background: #252525;
+    color: #FFFCF2;
+}
+
+body.dark-theme .back-games:hover {
+    background: #3333;
+    transform: translateX(-3px);
+}
+
+.herohead {
+    margin-top: 1px;
+    width: 90%;
+    justify-self: center;
+    justify-content: center;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.herohead h3 {
+    font-size: 30px;
+    margin-top: -30px;
+}
+
+.herohead h3,
+.herohead p {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+    white-space: nowrap;
+    padding-top: 8px;
+}
+
+#yellow {
+    color: #f1b10f;
+}
+
+#black {
+    color: black;
+}
+
+.game-card {
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    width: 50%;
+    min-height: 0;
+    margin: 20px auto;
+    border-radius: 22px;
+    padding: 30px;
+    box-shadow: 0 8px 25px rgba(40, 39, 25, 0.05);
+    font-family: 'Outfit', sans-serif;
+}
+
+.game-card .attempts {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 28px;
+    background: #FFF6D9;
+}
+
+.game-card .attempts strong {
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.game-card .attempts h3 {
+    font-weight: 600;
+}
+
+.game-card .input-area,
+.game-card .secret-area {
+    text-align: center;
+}
+
+.game-card .secret-area p {
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    margin-bottom: 19px;
+    color: #77715D;
+
+}
+
+.game-card .secret-box,
+.game-card .code-inputs {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.game-card .secret-box {
+    width: 58px;
+    height: 62px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #FFF6D9;
+    border: 1px solid #F0E4BB;
+    border-radius: 12px;
+    font-size: 27px;
+    font-weight: 700;
+    flex-shrink: 0;
+    font-family: sans-serif;
+}
+
+.game-card .input-area {
+    margin-top: 30px;
+}
+
+.game-card .input-area h3,
+.game-card .history h3 {
+    margin-bottom: 16px;
+    font-size: 18px;
+}
+
+.game-card .code-inputs {
+    margin-bottom: 20px;
+}
+
+.game-card .digit {
+    width: 58px;
+    height: 62px;
+    text-align: center;
+    outline: none;
+    background: #FFF6D9;
+    border: 1px solid #F0E4BB;
+    border-radius: 12px;
+    font-size: 27px;
+    font-weight: 800;
+    color: #282719;
+    transition: 0.3s ease;
+}
+
+.game-card .digit:focus {
+    border: 2px solid #F1B10F;
+    background: #FFF9E7;
+}
+
+.secret-area .secret-boxes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+#submit {
+    width: 100%;
+    margin-top: 8px;
+    padding: 14px;
+    background: #F5D65B;
+    color: #282719;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#submit:hover {
+    background: #edc943;
+    transform: translateY(-2px);
+}
+
+.game-card .input-area #message {
+    margin-top: 14px;
+    font-size: 16px;
+    color: #77715D;
+    text-align: center;
+}
+
+.game-card .history {
+    margin-top: 35px;
+}
+
+.game-card .history h3 {
+    font-size: 20px;
+    margin-bottom: 18px;
+    color: #282719;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.game-card .history .history-item {
+    /* display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px;
+    margin-bottom: 12px;
+    background: #FFFCF2;
+    border: 1px solid #F0E4BB;
+    border-radius: 12px; */
+    padding: 14px;
+    background: #FFFCF2;
+    border: 1px solid #F0E4BB;
+    border-radius: 12px;
+    color: #77715D;
+    font-size: 14px;
+}
+
+.game-card .result {
+    text-align: center;
+    margin-top: 25px;
+    padding: 25px;
+    background: #FFF6D9;
+    border-radius: 16px;
+}
+
+.game-card .result h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+    color: #282719;
+}
+
+.game-card .result p {
+    font-size: 15px;
+    color: #77715D;
+    margin-bottom: 20px;
+}
+
+.game-card .result #restart {
+    padding: 15px;
+    background: #F5D65B;
+    color: #282719;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.game-card .result #restart:hover {
+    background: #edc943;
+    transform: translateY(-2px);
+}
+
+.hidden {
+    display: none;
+}
+
+.guess-number {
+    font-size: 20px;
+    font-weight: 800;
+    color: #282719;
+    letter-spacing: 3px;
+}
+
+.guess-feedback {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    font-size: 14px;
+    color: #77715D;
+    white-space: nowrap;
+}
+
+.guess-feedback span:first-child {
+    color: #7b8f35;
+    font-weight: 700;
+}
+
+/* Dark theme */
+
+body.dark-theme {
+    background: #151515;
+}
+
+body.dark-theme .head {
+    color: #FFFCF2;
+}
+
+body.dark-theme #black {
+    color: #FFFCF2;
+}
+
+body.dark-theme .game-card {
+    background: #202020;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+body.dark-theme .attempts,
+body.dark-theme .secret-box,
+body.dark-theme .digit {
+    background: #292929;
+    border-color: #444;
+    color: #FFFCF2;
+}
+
+body.dark-theme .attempts h3,
+body.dark-theme .attempts strong,
+body.dark-theme .input-area h3,
+body.dark-theme .history h3 {
+    color: #FFFCF2;
+}
+
+body.dark-theme .secret-area p,
+body.dark-theme #message {
+    color: #aaa;
+}
+
+body.dark-theme .history-item {
+    background: #292929;
+    border-color: #444;
+}
+
+body.dark-theme .guess-number {
+    color: #FFFCF2;
+}
+
+body.dark-theme .guess-feedback {
+    color: #aaa;
+}
+
+body.dark-theme .result {
+    background: #292929;
+}
+
+body.dark-theme .result h2 {
+    color: #FFFCF2;
+}
+
+body.dark-theme .result p {
+    color: #aaa;
+}
+
+body.dark-theme .digit:focus {
+    border-color: #F5D65B;
+}
+
+html:has(body.dark-theme),
+body.dark-theme {
+    background: #101114;
+    color: #F5F3E9;
+}
+
+body.dark-theme .head {
+    color: #F5F3E9;
+}
+
+body.dark-theme .head .hd>i {
+    background: #292A32;
+    color: #F5D65B;
+}
+
+body.dark-theme .head #dark {
+    color: #F5D65B;
+}
+
+body.dark-theme .head #dark:hover {
+    color: #FFE58A;
+}
+
+body.dark-theme hr {
+    background: #33343C;
+}
+
+body.dark-theme .herohead {
+    color: #F5F3E9;
+}
+
+body.dark-theme .herohead p {
+    color: #A5A5AD;
+}
+
+body.dark-theme .digit:focus {
+    background: #292929;
+    color: #FFFCF2;
+    border: 2px solid #F5D65B;
+    outline: none;
+}
+
+.game-card #history {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    width: 100%;
+    padding: 0;
+    margin: 0;
+
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+.game-card #history .empty {
+    padding: 10px 0;
+    margin: 0;
+    text-align: center;
+
+    color: #77715D;
+    font-size: 14px;
+
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+.game-card #history .history-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px;
+
+    background: #FFFCF2;
+    border: 1px solid #F0E4BB;
+    border-radius: 12px;
+}
+
+.guess-number {
+    font-size: 20px;
+    font-weight: 800;
+    color: #282719;
+    letter-spacing: 3px;
+}
+
+.guess-feedback {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    font-size: 14px;
+    color: #77715D;
+    white-space: nowrap;
+}
+
+.guess-feedback span:first-child {
+    color: #7b8f35;
+    font-weight: 700;
+}
+
+body.dark-theme .game-card #history .empty {
+    color: #aaa;
+    background: transparent;
+    border: none;
+}
+
+body.dark-theme .game-card #history .history-item {
+    background: #292929;
+    border-color: #444;
+}
+
+body.dark-theme .game-card #history .guess-number {
+    color: #FFFCF2;
+}
+
+body.dark-theme .game-card #history .guess-feedback {
+    color: #aaa;
+}
+
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .game-card {
+        width: 70%;
+        box-sizing: border-box;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .head {
+        align-items: center;
+        font-size: 24px;
+    }
+
+    .head .hd {
+        margin-top: 15px;
+    }
+
+    .head .hd>i {
+        font-size: 24px;
+        margin-top: 0;
+    }
+
+    .head #dark {
+        margin-right: 20px;
+        margin-top: 20px;
+    }
+
+    hr {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .back-games {
+        margin-left: 20px;
+        font-size: 14px;
+    }
+
+    .herohead {
+        width: 95%;
+    }
+
+    .herohead h3 {
+        font-size: 25px;
+        margin-top: 5px;
+    }
+
+    .herohead p {
+        font-size: 14px;
+        white-space: normal;
+    }
+
+    .game-card {
+        width: 90%;
+        padding: 22px 16px;
+        box-sizing: border-box;
+    }
+
+    .game-card .attempts {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .game-card .attempts strong {
+        font-size: 18px;
+    }
+
+    .game-card .attempts h3 {
+        font-size: 15px;
+    }
+
+    .game-card .secret-boxes,
+    .game-card .code-inputs {
+        gap: 9px;
+    }
+
+    .game-card .secret-box,
+    .game-card .digit {
+        width: 52px;
+        height: 56px;
+        font-size: 24px;
+    }
+
+    .game-card .history {
+        margin-top: 28px;
+    }
+
+    .game-card #history .history-item {
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .guess-number {
+        font-size: 17px;
+        letter-spacing: 2px;
+    }
+
+    .guess-feedback {
+        gap: 8px;
+        font-size: 12px;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+    .game-card {
+        width: 94%;
+        padding: 20px 12px;
+    }
+
+    .game-card .attempts strong {
+        font-size: 16px;
+    }
+
+    .game-card .attempts h3 {
+        font-size: 13px;
+    }
+
+    .game-card .secret-box,
+    .game-card .digit {
+        width: 46px;
+        height: 52px;
+        font-size: 22px;
+    }
+
+    .game-card .secret-boxes,
+    .game-card .code-inputs {
+        gap: 7px;
+    }
+
+    .game-card .input-area h3,
+    .game-card .history h3 {
+        font-size: 17px;
+    }
+
+    .guess-number {
+        font-size: 15px;
+        letter-spacing: 1px;
+    }
+
+    .guess-feedback {
+        gap: 6px;
+        font-size: 11px;
+    }
+
+    .game-card #history .history-item {
+        padding: 10px 8px;
+    }
+}
+
+/* Very small mobile */
+@media (max-width: 350px) {
+
+    .game-card .secret-box,
+    .game-card .digit {
+        width: 40px;
+        height: 46px;
+        font-size: 20px;
+    }
+
+    .game-card .secret-boxes,
+    .game-card .code-inputs {
+        gap: 6px;
+    }
+
+    .guess-feedback {
+        font-size: 10px;
+        gap: 4px;
+    }
+
+    .guess-number {
+        font-size: 13px;
+    }
+}

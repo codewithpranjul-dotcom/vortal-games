@@ -1,0 +1,782 @@
+* {
+    padding: 0;
+    margin: 0;
+    transition: background-color 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+    box-sizing: border-box;
+}
+
+body,
+html {
+    background: #FFFCF2;
+}
+
+.head {
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Outfit', sans-serif;
+    color: #282719;
+    font-weight: 800;
+    font-size: 30px;
+}
+
+.head .hd>i {
+    margin-top: 20px;
+    background: #F5D65B;
+    margin-right: 5px;
+    font-size: 30px;
+    padding: 6px;
+    border: #F5D65B;
+    border-radius: 15px;
+}
+
+.head .hd {
+    margin-top: 20px;
+    font-size: large;
+    margin-left: 8px;
+}
+
+
+hr {
+    margin-top: 25px;
+    margin-left: 40px;
+    margin-right: 50px;
+    border: none;
+    height: 1px;
+    background: #f7eec8;
+}
+
+.head #dark {
+    margin-right: 40px;
+    color: #7b7b03;
+    font-size: 20px;
+    margin-top: 28px;
+}
+
+.head #dark:hover {
+    color: #888804;
+    cursor: pointer;
+}
+
+.back-games {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+    padding: 9px 14px;
+    background: #ede9d8;
+    color: #252525;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    margin-left: 40px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.back-games i {
+    color: #fdcb02;
+    font-size: 18px;
+}
+
+.back-games:hover {
+    background: #ebe5ca;
+    transform: translateX(-3px);
+}
+
+body.dark-theme .back-games {
+    background: #252525;
+    color: #FFFCF2;
+}
+
+body.dark-theme .back-games:hover {
+    background: #3333;
+    transform: translateX(-3px);
+}
+
+.herohead {
+    margin-top: 1px;
+    width: 90%;
+    justify-self: center;
+    justify-content: center;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-inline: auto;
+}
+
+.herohead h3 {
+    font-size: 30px;
+    margin-top: -30px;
+}
+
+.herohead h3,
+.herohead p {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+    white-space: nowrap;
+    padding-top: 8px;
+}
+
+#yellow {
+    color: #f1b10f;
+}
+
+#black {
+    color: black;
+}
+
+section {
+    max-width: 450px;
+    margin: auto;
+}
+
+#mode-screen h2 {
+    text-align: center;
+    margin-bottom: 22px;
+    font-weight: 700;
+    margin-top: 40px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#mode-screen .mode-options {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+    margin-top: 35px;
+}
+
+#mode-screen .mode-options .mode-card {
+    flex: 1;
+    min-height: 120px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background: white;
+    border: 2px solid #f7eec8;
+    gap: 12px;
+    border-radius: 15px;
+    color: #282719;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#mode-screen .mode-options .mode-card>i {
+    font-size: 28px;
+    color: rgb(45, 47, 31);
+}
+
+#mode-screen .mode-options .mode-card.active {
+    border-color: #F5D65B;
+    background: #f7eec8;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#start-game,
+#restart,
+#play-again,
+#result-mode {
+    width: 85%;
+    border: none;
+    border-radius: 12px;
+    font-family: sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    height: 48px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    background: #fddc59;
+    margin-top: 15px;
+    margin-left: 27px;
+}
+
+#start-game:hover,
+#restart:hover,
+#play-again:hover,
+#result-mode:hover {
+    background: #E9C644;
+    transform: translateY(-2px);
+}
+
+#restart {
+    margin-bottom: 40px;
+    margin-left: 35px;
+}
+
+#result-mode {
+    background: #f7eec8;
+}
+
+#start-game {
+    display: block;
+    margin: 15px auto;
+}
+
+#restart {
+    display: block;
+    margin: 15px auto 40px;
+}
+
+#game-screen .game-head {
+    margin-top: 40px;
+}
+
+#game-screen .game-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+#game-screen .game-head #mode-label {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#change-mode {
+    background: #f7eec8;
+    padding: 6px;
+    border: 1px solid #fddc59;
+    color: #282719;
+    cursor: pointer;
+    font-size: 12px;
+    margin-top: 8px;
+    border-radius: 9px;
+    padding: 8px;
+}
+
+.turn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: 600;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#turn-symbol {
+    color: #b99a18;
+    font-size: 28px;
+}
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    width: 100%;
+    max-width: 330px;
+    margin: 0 auto 25px;
+}
+
+#board .cell {
+    aspect-ratio: 1;
+    font-size: 45px;
+    font-weight: 700;
+    border: 1px solid #f7eec8;
+    background: white;
+    border-radius: 12px;
+    cursor: pointer;
+    color: #282719;
+}
+
+#board .cell:disabled {
+    cursor: not-allowed;
+}
+
+#board .cell.winner {
+    background: #fff0a8;
+    border-color: #F5D65B;
+}
+
+#result-screen h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+    text-align: center;
+    font-weight: 700;
+    margin-top: 40px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#result-screen p {
+    margin-bottom: 25px;
+    text-align: center;
+    font-weight: 500;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+html:has(body.dark-theme),
+body.dark-theme {
+    background: #171717;
+    color: #FFFCF2;
+}
+
+
+/* DARK THEME */
+
+body.dark-theme,
+body.dark-theme html {
+    background: #171717;
+    color: #FFFCF2;
+}
+
+/* Header */
+
+body.dark-theme .head {
+    color: #FFFCF2;
+}
+
+body.dark-theme .head .hd i {
+    background: #333;
+    color: #F5D65B;
+}
+
+body.dark-theme .head #dark {
+    color: #F5D65B;
+}
+
+body.dark-theme hr {
+    background: #383838;
+}
+
+/* Back to Games */
+
+body.dark-theme .back-games {
+    background: #252525;
+    color: #FFFCF2;
+}
+
+body.dark-theme .back-games i {
+    color: #F5D65B;
+}
+
+body.dark-theme .back-games:hover {
+    background: #333;
+}
+
+/* Hero Heading */
+
+body.dark-theme #black {
+    color: #FFFCF2;
+}
+
+body.dark-theme .herohead p {
+    color: #ccc;
+}
+
+/* Mode Selection */
+
+body.dark-theme #mode-screen h2 {
+    color: #FFFCF2;
+}
+
+body.dark-theme #mode-screen .mode-card {
+    background: #252525;
+    color: #FFFCF2;
+    border-color: #383838;
+}
+
+body.dark-theme #mode-screen .mode-card i {
+    color: #F5D65B;
+}
+
+body.dark-theme #mode-screen .mode-card.active {
+    background: #39331c;
+    border-color: #F5D65B;
+}
+
+/* Main Buttons */
+
+body.dark-theme #start-game,
+body.dark-theme #restart,
+body.dark-theme #play-again {
+    background: #F5D65B;
+    color: #282719;
+}
+
+body.dark-theme #result-mode {
+    background: #333;
+    color: #FFFCF2;
+    border: 1px solid #555;
+}
+
+/* Game Screen */
+
+body.dark-theme #mode-label,
+body.dark-theme .turn {
+    color: #FFFCF2;
+}
+
+body.dark-theme #turn-symbol {
+    color: #F5D65B;
+}
+
+body.dark-theme #change-mode {
+    background: #252525;
+    color: #FFFCF2;
+    border-color: #555;
+}
+
+/* Game Board */
+
+body.dark-theme #board .cell {
+    background: #252525;
+    color: #FFFCF2;
+    border-color: #444;
+}
+
+body.dark-theme #board .cell.winner {
+    background: #39331c;
+    border-color: #F5D65B;
+}
+
+/* Result Screen */
+
+body.dark-theme #result-screen h2 {
+    color: #F5D65B;
+}
+
+body.dark-theme #result-screen p {
+    color: #ccc;
+}
+
+
+body.dark-theme #game-screen {
+    color: #FFFCF2;
+}
+
+body.dark-theme #game-screen .game-head {
+    color: #FFFCF2;
+}
+
+body.dark-theme #game-screen #mode-label {
+    color: #FFFCF2;
+}
+
+body.dark-theme #game-screen #change-mode {
+    background: #252525;
+    color: #FFFCF2;
+    border: 1px solid #555;
+}
+
+body.dark-theme #game-screen .turn {
+    color: #FFFCF2;
+}
+
+body.dark-theme #game-screen #turn-symbol {
+    color: #F5D65B;
+}
+
+/* GAME BOARD */
+
+body.dark-theme #game-screen #board .cell {
+    background: #252525;
+    color: #FFFCF2;
+    border: 1px solid #444;
+}
+
+body.dark-theme #game-screen #board .cell:disabled {
+    color: #FFFCF2;
+}
+
+body.dark-theme #game-screen #board .cell.winner {
+    background: #514719;
+    color: #F5D65B;
+    border: 1px solid #F5D65B;
+}
+
+/* RESTART BUTTON */
+
+body.dark-theme #game-screen #restart {
+    background: #F5D65B;
+    color: #282719;
+}
+
+/* RESULT SCREEN */
+
+body.dark-theme #result-screen {
+    color: #FFFCF2;
+}
+
+body.dark-theme #result-screen h2 {
+    color: #F5D65B;
+}
+
+body.dark-theme #result-screen p {
+    color: #ccc;
+}
+
+body.dark-theme #result-screen #play-again {
+    background: #F5D65B;
+    color: #282719;
+}
+
+body.dark-theme #result-screen #result-mode {
+    background: #252525;
+    color: #FFFCF2;
+    border: 1px solid #444;
+}
+
+/* BUTTON HOVER EFFECTS */
+
+body.dark-theme #game-screen #restart:hover,
+body.dark-theme #result-screen #play-again:hover {
+    background: #E9C644;
+}
+
+body.dark-theme #result-screen #result-mode:hover {
+    background: #333;
+}
+
+/* RESPONSIVE DESIGN */
+
+/* TABLETS */
+@media (max-width: 768px) {
+
+    .head {
+        font-size: 25px;
+    }
+
+    .head .hd {
+        margin-left: 15px;
+    }
+
+    .head #dark {
+        margin-right: 20px;
+    }
+
+    hr {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .back-games {
+        margin-left: 20px;
+    }
+
+    .herohead {
+        width: 95%;
+    }
+
+    .herohead h3 {
+        font-size: 27px;
+        margin-top: -20px;
+    }
+
+    section {
+        width: 90%;
+    }
+
+    #board {
+        max-width: 320px;
+    }
+
+}
+
+
+/* MOBILE PHONES */
+@media (max-width: 480px) {
+
+    .head {
+        font-size: 21px;
+    }
+
+    .head .hd {
+        margin-top: 18px;
+        margin-left: 10px;
+    }
+
+    .head .hd>i {
+        font-size: 23px;
+        padding: 5px;
+        border-radius: 12px;
+        margin-top: 15px;
+    }
+
+    .head #dark {
+        font-size: 18px;
+        margin-right: 15px;
+        margin-top: 24px;
+    }
+
+    hr {
+        margin: 20px 12px 0;
+    }
+
+    .back-games {
+        margin-left: 12px;
+        margin-top: 12px;
+        padding: 8px 11px;
+        font-size: 14px;
+    }
+
+    .herohead {
+        width: 100%;
+        padding: 0 10px;
+    }
+
+    .herohead h3 {
+        font-size: 24px;
+        margin-top: 10px;
+    }
+
+    .herohead p {
+        font-size: 13px;
+        white-space: normal;
+    }
+
+    section {
+        width: 92%;
+        max-width: 450px;
+    }
+
+    #mode-screen h2 {
+        font-size: 21px;
+        margin-top: 30px;
+        margin-bottom: 15px;
+    }
+
+    #mode-screen .mode-options {
+        gap: 10px;
+        margin-top: 25px;
+    }
+
+    #mode-screen .mode-options .mode-card {
+        min-height: 105px;
+        font-size: 14px;
+        gap: 9px;
+    }
+
+    #mode-screen .mode-options .mode-card>i {
+        font-size: 24px;
+    }
+
+    #start-game,
+    #restart,
+    #play-again,
+    #result-mode {
+        width: 90%;
+        height: 46px;
+        font-size: 14px;
+    }
+
+    #game-screen .game-head {
+        margin-top: 30px;
+        margin-bottom: 20px;
+    }
+
+    #game-screen .game-head #mode-label {
+        font-size: 15px;
+    }
+
+    #change-mode {
+        font-size: 11px;
+        padding: 7px;
+    }
+
+    .turn {
+        font-size: 17px;
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    #turn-symbol {
+        font-size: 24px;
+    }
+
+    #board {
+        width: 100%;
+        max-width: 300px;
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    #board .cell {
+        font-size: 38px;
+        border-radius: 10px;
+    }
+
+    #restart {
+        margin-bottom: 30px;
+    }
+
+    #result-screen h2 {
+        font-size: 25px;
+        margin-top: 30px;
+    }
+
+    #result-screen p {
+        font-size: 14px;
+        padding: 0 10px;
+    }
+
+    #play-again {
+        margin-left: 16px;
+    }
+
+    #result-mode {
+        margin-left: 16px;
+    }
+
+}
+
+
+/* SMALL MOBILE PHONES */
+@media (max-width: 360px) {
+
+    .head {
+        font-size: 19px;
+    }
+
+    .head .hd>i {
+        font-size: 21px;
+    }
+
+    .herohead h3 {
+        font-size: 21px;
+    }
+
+    .herohead p {
+        font-size: 12px;
+    }
+
+    #mode-screen .mode-options {
+        gap: 7px;
+    }
+
+    #mode-screen .mode-options .mode-card {
+        min-height: 95px;
+        font-size: 12px;
+    }
+
+    #board {
+        max-width: 270px;
+        gap: 7px;
+    }
+
+    #board .cell {
+        font-size: 34px;
+    }
+
+}
+
+@media (max-width: 480px) {
+    .back-games {
+        padding: 6px 9px;
+        font-size: 12px;
+        gap: 6px;
+        border-radius: 9px;
+    }
+
+    .back-games i {
+        font-size: 14px;
+    }
+}
+
